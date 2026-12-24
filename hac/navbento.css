@@ -31,7 +31,8 @@
 .hac-mainmenu-grid {
   margin: 2rem auto;
   display: grid;
-  grid-template-columns: 1fr 0.33fr 0.66fr 0.5fr 0.5fr;
+  grid-template-columns: repeat(autofit, minmax(min(200px, 100%), 1fr));
+  /* grid-template-columns: 1fr 0.33fr 0.66fr 0.5fr 0.5fr; */
   /* grid-template-rows: repeat(3, auto); */
   background-color: var(--white);
   border-radius: 10px;
